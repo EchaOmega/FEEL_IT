@@ -1,0 +1,157 @@
+{
+  "bemusepack_url": "bemuse-data/sound/metadata.json",
+  "charts": [
+    {
+      "md5": "7165498753e924d389138ef784fd0f34",
+      "info": {
+        "title": "FEEL_IT",
+        "artist": "Eraser",
+        "genre": "Hardcore",
+        "subtitles": [
+          "[HYPER]"
+        ],
+        "subartists": [
+          "movie:#BMPZZ / obj:Echa"
+        ],
+        "difficulty": 3,
+        "level": 11
+      },
+      "noteCount": 927,
+      "bpm": {
+        "init": 462.119,
+        "min": 462.119,
+        "median": 462.119,
+        "max": 462.119
+      },
+      "duration": 71.04230728448732,
+      "scratch": true,
+      "keys": "7K",
+      "file": "_FEEL_IT_H.bms"
+    },
+    {
+      "md5": "c0a5f8256c78f17c214df586fee665f7",
+      "info": {
+        "title": "FEEL_IT",
+        "artist": "Eraser",
+        "genre": "Hardcore",
+        "subtitles": [
+          "[NORMAL]"
+        ],
+        "subartists": [
+          "movie:#BMPZZ / obj:Echa"
+        ],
+        "difficulty": 2,
+        "level": 8
+      },
+      "noteCount": 544,
+      "bpm": {
+        "init": 462.119,
+        "min": 462.119,
+        "median": 462.119,
+        "max": 462.119
+      },
+      "duration": 71.04230728448732,
+      "scratch": true,
+      "keys": "7K",
+      "file": "_FEEL_IT_N.bms"
+    },
+    {
+      "md5": "3de876fbf7ddd35244f831b4e4873604",
+      "info": {
+        "title": "FEEL_IT",
+        "artist": "Eraser",
+        "genre": "Hardcore",
+        "subtitles": [
+          "[ANOTHER]"
+        ],
+        "subartists": [
+          "movie:#BMPZZ / obj:Echa"
+        ],
+        "difficulty": 4,
+        "level": 12
+      },
+      "noteCount": 1253,
+      "bpm": {
+        "init": 462.119,
+        "min": 462.119,
+        "median": 462.119,
+        "max": 462.119
+      },
+      "duration": 71.04230728448732,
+      "scratch": true,
+      "keys": "7K",
+      "file": "_FEEL_IT_A.bms"
+    },
+    {
+      "md5": "a621aa5c6ef3a0f5c398083febe74af5",
+      "info": {
+        "title": "FEEL_IT",
+        "artist": "Eraser",
+        "genre": "Hardcore",
+        "subtitles": [
+          "[BEGINNER]"
+        ],
+        "subartists": [
+          "movie:#BMPZZ / obj:Echa"
+        ],
+        "difficulty": 1,
+        "level": 4
+      },
+      "noteCount": 349,
+      "bpm": {
+        "init": 462.119,
+        "min": 462.119,
+        "median": 462.119,
+        "max": 462.119
+      },
+      "duration": 71.04230728448732,
+      "scratch": true,
+      "keys": "7K",
+      "file": "_FEEL_IT_B.bms"
+    },
+    {
+      "md5": "09e87d86d394527f2216c518b940d1a8",
+      "info": {
+        "title": "FEEL_IT [AUTOPLAY ONLY]",
+        "artist": "Eraser",
+        "genre": "Hardcore",
+        "subtitles": [
+          "[DO_YOU_FEEL_IT?]"
+        ],
+        "subartists": [
+          "movie:#BMPZZ / obj:Echa"
+        ],
+        "difficulty": 0,
+        "level": 462
+      },
+      "noteCount": 2443,
+      "bpm": {
+        "init": 462.119,
+        "min": 462.119,
+        "median": 462.119,
+        "max": 924.238
+      },
+      "duration": 71.04230728448732,
+      "scratch": true,
+      "keys": "7K",
+      "file": "_FEEL_IT_IMPOSSIBLE.bms"
+    }
+  ],
+  "title": "FEEL_IT",
+  "artist": "Eraser",
+  "genre": "Hardcore",
+  "bpm": 462.119,
+  "song_url": "https://soundcloud.com/eraser_8324_second/feel_it",
+  "bms_url": "https://venue.bmssearch.net/letsbmsedit4/19",
+  "youtube_url": "https://www.youtube.com/watch?v=-agHIuQtU0c",
+  "bmssearch_id": "HaGC3qapZQt2I-",
+  "artist_url": "https://linktr.ee/eraser8324",
+  "readme": "README.md",
+  "replaygain": "-15.37 dB",
+  "preview_offset": 39.5,
+  "preview_url": "bemuse-data/preview.mp3",
+  "back_image_url": "bemuse-data/back_image.png",
+  "eyecatch_image_url": "bemuse-data/eyecatch_image.png",
+  "video_url": "bemuse-data/bga.mp4",
+  "video_offset": 0.5
+}

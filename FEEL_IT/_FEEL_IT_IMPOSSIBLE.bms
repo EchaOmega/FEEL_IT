@@ -1,0 +1,2408 @@
+
+*---------------------- HEADER FIELD
+
+#PLAYER 1
+#GENRE Hardcore
+#TITLE FEEL_IT [AUTOPLAY ONLY]
+#ARTIST Eraser
+#BPM 462.119
+#PLAYLEVEL 462
+#RANK 3
+
+#SUBTITLE [DO_YOU_FEEL_IT?]
+#SUBARTIST movie:#BMPZZ / obj:Echa
+#STAGEFILE _stage.png
+#BANNER _banner.png
+#BACKBMP _back.png
+
+#DIFFICULTY 0
+#TOTAL 727
+#LNTYPE 1
+
+#WAV01 1 kick normal_000.wav
+#WAV02 1 kick normal_002.wav
+#WAV03 1 kick normal_004.wav
+#WAV04 1 kick normal_006.wav
+#WAV05 1 kick normal_008.wav
+#WAV06 1 kick normal_010.wav
+#WAV07 2 kick that kick 1_001.wav
+#WAV08 2 kick that kick 1_003.wav
+#WAV09 2 kick that kick 1_005.wav
+#WAV0A 2 kick that kick 1_007.wav
+#WAV0B 2 kick that kick 1_009.wav
+#WAV0C 2 kick that kick 1_010.wav
+#WAV0D 2 kick that kick 1_012.wav
+#WAV0E 2 kick that kick 1_013.wav
+#WAV0F 2 kick that kick 1_014.wav
+#WAV0G 2 kick that kick 1_015.wav
+#WAV0H 2 kick that kick 1_016.wav
+#WAV0I 2 kick that kick 1_017.wav
+#WAV0J 2 kick that kick 1_018.wav
+#WAV0K 2 kick that kick 1_019.wav
+#WAV0L 2 kick that kick 1_020.wav
+#WAV0M 2 kick that kick 1_021.wav
+#WAV0N 2 kick that kick 1_022.wav
+#WAV0O 2 kick that kick 1_024.wav
+#WAV0P 2 kick that kick 1_026.wav
+#WAV0Q 2 kick that kick 1_028.wav
+#WAV0R 2 kick that kick 1_029.wav
+#WAV0S 2 kick that kick 1_030.wav
+#WAV0T 2 kick that kick 1_031.wav
+#WAV0U 2 kick that kick 1_032.wav
+#WAV0V 2 kick that kick 1_033.wav
+#WAV0W 2 kick that kick 1_034.wav
+#WAV0X 2 kick that kick 1_035.wav
+#WAV0Y 2 kick that kick 1_036.wav
+#WAV0Z 3 kick that kick 2_001.wav
+#WAV10 3 kick that kick 2_003.wav
+#WAV11 3 kick that kick 2_004.wav
+#WAV12 3 kick that kick 2_006.wav
+#WAV13 3 kick that kick 2_008.wav
+#WAV14 4 snare_001.wav
+#WAV15 4 snare_003.wav
+#WAV16 4 snare_004.wav
+#WAV17 5 hats_001.wav
+#WAV18 5 hats_003.wav
+#WAV19 5 hats_005.wav
+#WAV1A 5 hats_006.wav
+#WAV1B 5 hats_008.wav
+#WAV1C 5 hats_010.wav
+#WAV1D 5 hats_011.wav
+#WAV1E 5 hats_012.wav
+#WAV1F 5 hats_013.wav
+#WAV1G 5 hats_014.wav
+#WAV1H 5 hats_015.wav
+#WAV1I 5 hats_016.wav
+#WAV1J 5 hats_017.wav
+#WAV1K 5 hats_018.wav
+#WAV1L 5 hats_019.wav
+#WAV1M 5 hats_020.wav
+#WAV1N 5 hats_021.wav
+#WAV1O 5 hats_022.wav
+#WAV1P 5 hats_023.wav
+#WAV1Q 5 hats_024.wav
+#WAV1R 5 hats_025.wav
+#WAV1S 5 hats_026.wav
+#WAV1T 5 hats_027.wav
+#WAV1U 5 hats_028.wav
+#WAV1V 7 piano_nerf_000.wav
+#WAV1W 7 piano_nerf_001.wav
+#WAV1X 7 piano_nerf_002.wav
+#WAV1Y 7 piano_nerf_003.wav
+#WAV1Z 7 piano_nerf_004.wav
+#WAV20 7 piano_nerf_005.wav
+#WAV21 7 piano_nerf_006.wav
+#WAV22 7 piano_nerf_007.wav
+#WAV23 7 piano_nerf_008.wav
+#WAV24 7 piano_nerf_009.wav
+#WAV25 7 piano_nerf_010.wav
+#WAV26 7 piano_nerf_011.wav
+#WAV27 7 piano_nerf_012.wav
+#WAV28 7 piano_nerf_013.wav
+#WAV29 7 piano_nerf_014.wav
+#WAV2A 7 piano_nerf_015.wav
+#WAV2B 7 piano_nerf_016.wav
+#WAV2C 7 piano_nerf_017.wav
+#WAV2D 7 piano_nerf_018.wav
+#WAV2E 7 piano_nerf_019.wav
+#WAV2F 7 piano_nerf_020.wav
+#WAV2G 7 piano_nerf_021.wav
+#WAV2H 7 piano_nerf_022.wav
+#WAV2I 7 piano_nerf_023.wav
+#WAV2J 7 piano_nerf_024.wav
+#WAV2K 7 piano_nerf_025.wav
+#WAV2L 7 piano_nerf_026.wav
+#WAV2M 7 piano_nerf_027.wav
+#WAV2N 7 piano_nerf_028.wav
+#WAV2O 7 piano_nerf_029.wav
+#WAV2P 7 piano_nerf_030.wav
+#WAV2Q 7 piano_nerf_031.wav
+#WAV2R 7 piano_nerf_032.wav
+#WAV2S 7 piano_nerf_033.wav
+#WAV2T 7 piano_nerf_034.wav
+#WAV2U 7 piano_nerf_035.wav
+#WAV2V 7 piano_nerf_036.wav
+#WAV2W 7 piano_nerf_037.wav
+#WAV2X 7 piano_nerf_038.wav
+#WAV2Y 7 piano_nerf_039.wav
+#WAV2Z 7 piano_nerf_040.wav
+#WAV30 7 piano_nerf_041.wav
+#WAV31 7 piano_nerf_042.wav
+#WAV32 7 piano_nerf_043.wav
+#WAV33 7 piano_nerf_044.wav
+#WAV34 7 piano_nerf_045.wav
+#WAV35 7 piano_nerf_046.wav
+#WAV36 7 piano_nerf_047.wav
+#WAV37 7 piano_nerf_048.wav
+#WAV38 7 piano_nerf_049.wav
+#WAV39 7 piano_nerf_050.wav
+#WAV3A 7 piano_nerf_051.wav
+#WAV3B 7 piano_nerf_052.wav
+#WAV3C 7 piano_nerf_053.wav
+#WAV3D 7 piano_nerf_054.wav
+#WAV3E 7 piano_nerf_055.wav
+#WAV3F 7 piano_nerf_056.wav
+#WAV3G 7 piano_nerf_057.wav
+#WAV3H 7 piano_nerf_058.wav
+#WAV3I 7 piano_nerf_059.wav
+#WAV3J 7 piano_nerf_060.wav
+#WAV3K 7 piano_nerf_061.wav
+#WAV3L 7 piano_nerf_062.wav
+#WAV3M 7 piano_nerf_063.wav
+#WAV3N 7 piano_nerf_064.wav
+#WAV3O 7 piano_nerf_065.wav
+#WAV3P 7 piano_nerf_066.wav
+#WAV3Q 7 piano_nerf_067.wav
+#WAV3R 7 piano_nerf_068.wav
+#WAV3S 7 piano_nerf_069.wav
+#WAV3T 7 piano_nerf_070.wav
+#WAV3U 7 piano_nerf_071.wav
+#WAV3V 7 piano_nerf_072.wav
+#WAV3W 7 piano_nerf_073.wav
+#WAV3X 7 piano_nerf_074.wav
+#WAV3Y 7 piano_nerf_075.wav
+#WAV3Z 7 piano_nerf_076.wav
+#WAV40 7 piano_nerf_077.wav
+#WAV41 7 piano_nerf_078.wav
+#WAV42 7 piano_nerf_079.wav
+#WAV43 7 piano_nerf_080.wav
+#WAV44 7 piano_nerf_081.wav
+#WAV45 7 piano_nerf_082.wav
+#WAV46 7 piano_nerf_083.wav
+#WAV47 7 piano_nerf_084.wav
+#WAV48 7 piano_nerf_085.wav
+#WAV49 7 piano_nerf_086.wav
+#WAV4A 7 piano_nerf_087.wav
+#WAV4B 7 piano_nerf_088.wav
+#WAV4C 7 piano_nerf_089.wav
+#WAV4D 7 piano_nerf_090.wav
+#WAV4E 7 piano_nerf_091.wav
+#WAV4F 7 piano_nerf_092.wav
+#WAV4G 7 piano_nerf_093.wav
+#WAV4H 7 piano_nerf_094.wav
+#WAV4I 7 piano_nerf_095.wav
+#WAV4J 7 piano_nerf_096.wav
+#WAV4K 7 piano_nerf_097.wav
+#WAV4L 7 piano_nerf_098.wav
+#WAV4M 7 piano_nerf_099.wav
+#WAV4N 7 piano_nerf_100.wav
+#WAV4O 7 piano_nerf_101.wav
+#WAV4P 7 piano_nerf_102.wav
+#WAV4Q 7 piano_nerf_103.wav
+#WAV4R 7 piano_nerf_104.wav
+#WAV4S 7 piano_nerf_105.wav
+#WAV4T 7 piano_nerf_106.wav
+#WAV4U 7 piano_nerf_107.wav
+#WAV4V 7 piano_nerf_108.wav
+#WAV4W 7 piano_nerf_109.wav
+#WAV4X 7 piano_nerf_110.wav
+#WAV4Y 7 piano_nerf_111.wav
+#WAV4Z 7 piano_nerf_112.wav
+#WAV50 7 piano_nerf_113.wav
+#WAV51 7 piano_nerf_114.wav
+#WAV52 7 piano_nerf_115.wav
+#WAV53 7 piano_nerf_116.wav
+#WAV54 7 piano_nerf_117.wav
+#WAV55 7 piano_nerf_118.wav
+#WAV56 7 piano_nerf_119.wav
+#WAV57 7 piano_nerf_120.wav
+#WAV58 7 piano_nerf_121.wav
+#WAV59 7 piano_nerf_122.wav
+#WAV5A 7 piano_nerf_123.wav
+#WAV5B 7 piano_nerf_124.wav
+#WAV5C 7 piano_nerf_125.wav
+#WAV5D 7 piano_nerf_126.wav
+#WAV5E 7 piano_nerf_127.wav
+#WAV5F 7 piano_nerf_128.wav
+#WAV5G 7 piano_nerf_129.wav
+#WAV5H 7 piano_nerf_130.wav
+#WAV5I 7 piano_nerf_131.wav
+#WAV5J 7 piano_nerf_132.wav
+#WAV5K 7 piano_nerf_133.wav
+#WAV5L 7 piano_nerf_134.wav
+#WAV5M 7 piano_nerf_135.wav
+#WAV5N 7 piano_nerf_136.wav
+#WAV5O 7 piano_nerf_137.wav
+#WAV5P 7 piano_nerf_138.wav
+#WAV5Q 7 piano_nerf_139.wav
+#WAV5R 7 piano_nerf_140.wav
+#WAV5S 7 piano_nerf_141.wav
+#WAV5T 7 piano_nerf_142.wav
+#WAV5U 7 piano_nerf_143.wav
+#WAV5V 7 piano_nerf_144.wav
+#WAV5W 7 piano_nerf_145.wav
+#WAV5X 7 piano_nerf_146.wav
+#WAV5Y 7 piano_nerf_147.wav
+#WAV5Z 7 piano_nerf_148.wav
+#WAV60 7 piano_nerf_149.wav
+#WAV61 7 piano_nerf_150.wav
+#WAV62 7 piano_nerf_151.wav
+#WAV63 7 piano_nerf_152.wav
+#WAV64 7 piano_nerf_153.wav
+#WAV65 7 piano_nerf_154.wav
+#WAV66 7 piano_nerf_155.wav
+#WAV67 7 piano_nerf_156.wav
+#WAV68 7 piano_nerf_157.wav
+#WAV69 7 piano_nerf_158.wav
+#WAV6A 7 piano_nerf_159.wav
+#WAV6B 7 piano_nerf_160.wav
+#WAV6C 7 piano_nerf_161.wav
+#WAV6D 7 piano_nerf_162.wav
+#WAV6E 7 piano_nerf_163.wav
+#WAV6F 7 piano_nerf_164.wav
+#WAV6G 7 piano_nerf_165.wav
+#WAV6H 7 piano_nerf_166.wav
+#WAV6I 7 piano_nerf_167.wav
+#WAV6J 7 piano_nerf_168.wav
+#WAV6K 7 piano_nerf_169.wav
+#WAV6L 7 piano_nerf_170.wav
+#WAV6M 7 piano_nerf_171.wav
+#WAV6N 7 piano_nerf_172.wav
+#WAV6O 7 piano_nerf_173.wav
+#WAV6P 7 piano_nerf_174.wav
+#WAV6Q 7 piano_nerf_175.wav
+#WAV6R 7 piano_nerf_176.wav
+#WAV6S 7 piano_nerf_177.wav
+#WAV6T 7 piano_nerf_178.wav
+#WAV6U 7 piano_nerf_179.wav
+#WAV6V 7 piano_nerf_180.wav
+#WAV6W 7 piano_nerf_181.wav
+#WAV6X 7 piano_nerf_182.wav
+#WAV6Y 7 piano_nerf_183.wav
+#WAV6Z 7 piano_nerf_184.wav
+#WAV70 7 piano_nerf_185.wav
+#WAV71 7 piano_nerf_186.wav
+#WAV72 7 piano_nerf_187.wav
+#WAV73 7 piano_nerf_188.wav
+#WAV74 7 piano_nerf_189.wav
+#WAV75 7 piano_nerf_190.wav
+#WAV76 7 piano_nerf_191.wav
+#WAV77 7 piano_nerf_192.wav
+#WAV78 7 piano_nerf_193.wav
+#WAV79 7 piano_nerf_194.wav
+#WAV7A 7 piano_nerf_195.wav
+#WAV7B 7 piano_nerf_196.wav
+#WAV7C 7 piano_nerf_197.wav
+#WAV7D 7 piano_nerf_198.wav
+#WAV7E 7 piano_nerf_199.wav
+#WAV7F 7 piano_nerf_200.wav
+#WAV7G 7 piano_nerf_201.wav
+#WAV7H 7 piano_nerf_202.wav
+#WAV7I 7 piano_nerf_203.wav
+#WAV7J 7 piano_nerf_204.wav
+#WAV7K 7 piano_nerf_205.wav
+#WAV7L 7 piano_nerf_206.wav
+#WAV7M 7 piano_nerf_207.wav
+#WAV7N 7 piano_nerf_208.wav
+#WAV7O 7 piano_nerf_209.wav
+#WAV7P 7 piano_nerf_210.wav
+#WAV7Q 7 piano_nerf_211.wav
+#WAV7R 7 piano_nerf_212.wav
+#WAV7S 7 piano_nerf_213.wav
+#WAV7T 7 piano_nerf_214.wav
+#WAV7U 7 piano_nerf_215.wav
+#WAV7V 7 piano_nerf_216.wav
+#WAV7W 7 piano_nerf_217.wav
+#WAV7X 7 piano_nerf_218.wav
+#WAV7Y 7 piano_nerf_219.wav
+#WAV7Z 7 piano_nerf_220.wav
+#WAV80 7 piano_nerf_221.wav
+#WAV81 7 piano_nerf_222.wav
+#WAV82 7 piano_nerf_223.wav
+#WAV83 7 piano_nerf_224.wav
+#WAV84 7 piano_nerf_225.wav
+#WAV85 7 piano_nerf_226.wav
+#WAV86 7 piano_nerf_227.wav
+#WAV87 7 piano_nerf_228.wav
+#WAV88 7 piano_nerf_229.wav
+#WAV89 7 piano_nerf_230.wav
+#WAV8A 7 piano_nerf_231.wav
+#WAV8B 7 piano_nerf_232.wav
+#WAV8C 7 piano_nerf_233.wav
+#WAV8D 7 piano_nerf_234.wav
+#WAV8E 7 piano_nerf_235.wav
+#WAV8F 7 piano_nerf_236.wav
+#WAV8G 7 piano_nerf_237.wav
+#WAV8H 7 piano_nerf_238.wav
+#WAV8I 7 piano_nerf_239.wav
+#WAV8J 7 piano_nerf_240.wav
+#WAV8K 7 piano_nerf_241.wav
+#WAV8L 7 piano_nerf_242.wav
+#WAV8M 7 piano_nerf_243.wav
+#WAV8N 7 piano_nerf_244.wav
+#WAV8O 7 piano_nerf_245.wav
+#WAV8P 7 piano_nerf_246.wav
+#WAV8Q 7 piano_nerf_247.wav
+#WAV8R 7 piano_nerf_248.wav
+#WAV8S 7 piano_nerf_249.wav
+#WAV8T 7 piano_nerf_250.wav
+#WAV8U 7 piano_nerf_251.wav
+#WAV8V 7 piano_nerf_252.wav
+#WAV8W 7 piano_nerf_253.wav
+#WAV8X 7 piano_nerf_254.wav
+#WAV8Y 7 piano_nerf_255.wav
+#WAV8Z 7 piano_nerf_256.wav
+#WAV90 7 piano_nerf_257.wav
+#WAV91 7 piano_nerf_258.wav
+#WAV92 7 piano_nerf_259.wav
+#WAV93 7 piano_nerf_260.wav
+#WAV94 7 piano_nerf_261.wav
+#WAV95 7 piano_nerf_262.wav
+#WAV96 7 piano_nerf_263.wav
+#WAV97 7 piano_nerf_264.wav
+#WAV98 7 piano_nerf_265.wav
+#WAV99 7 piano_nerf_266.wav
+#WAV9A 7 piano_nerf_267.wav
+#WAV9B 7 piano_nerf_268.wav
+#WAV9C 7 piano_nerf_269.wav
+#WAV9D 7 piano_nerf_270.wav
+#WAV9E 7 piano_nerf_271.wav
+#WAV9F 7 piano_nerf_272.wav
+#WAV9G 7 piano_nerf_273.wav
+#WAV9H 7 piano_nerf_274.wav
+#WAV9I 7 piano_nerf_275.wav
+#WAV9J 7 piano_nerf_276.wav
+#WAV9K 7 piano_nerf_277.wav
+#WAV9L 7 piano_nerf_278.wav
+#WAV9M 7 piano_nerf_279.wav
+#WAV9N 7 piano_nerf_280.wav
+#WAV9O 7 piano_nerf_281.wav
+#WAV9P 7 piano_nerf_282.wav
+#WAV9Q 7 piano_nerf_283.wav
+#WAV9R 7 piano_nerf_284.wav
+#WAV9S 7 piano_nerf_285.wav
+#WAV9T 7 piano_nerf_286.wav
+#WAV9U 7 piano_nerf_287.wav
+#WAV9V 7 piano_nerf_288.wav
+#WAV9W 7 piano_nerf_289.wav
+#WAV9X 7 piano_nerf_290.wav
+#WAV9Y 7 piano_nerf_291.wav
+#WAV9Z 7 piano_532.wav
+#WAVA0 7 piano_533.wav
+#WAVA1 7 piano_534.wav
+#WAVA2 7 piano_535.wav
+#WAVA3 7 piano_536.wav
+#WAVA4 7 piano_537.wav
+#WAVA5 7 piano_538.wav
+#WAVA6 7 piano_539.wav
+#WAVA7 7 piano_300.wav
+#WAVA8 7 piano_301.wav
+#WAVA9 7 piano_302.wav
+#WAVAA 7 piano_303.wav
+#WAVAB 7 piano_304.wav
+#WAVAC 7 piano_305.wav
+#WAVAD 7 piano_306.wav
+#WAVAE 7 piano_307.wav
+#WAVAF 7 piano_308.wav
+#WAVAG 7 piano_309.wav
+#WAVAH 7 piano_310.wav
+#WAVAI 7 piano_311.wav
+#WAVAJ 7 piano_312.wav
+#WAVAK 7 piano_313.wav
+#WAVAL 7 piano_314.wav
+#WAVAM 7 piano_315.wav
+#WAVAN 7 piano_316.wav
+#WAVAO 7 piano_317.wav
+#WAVAP 7 piano_318.wav
+#WAVAQ 7 piano_319.wav
+#WAVAR 7 piano_320.wav
+#WAVAS 7 piano_321.wav
+#WAVAT 7 piano_322.wav
+#WAVAU 7 piano_323.wav
+#WAVAV 7 piano_324.wav
+#WAVAW 7 piano_325.wav
+#WAVAX 7 piano_326.wav
+#WAVAY 7 piano_327.wav
+#WAVAZ 7 piano_328.wav
+#WAVB0 7 piano_329.wav
+#WAVB1 7 piano_330.wav
+#WAVB2 7 piano_331.wav
+#WAVB3 7 piano_332.wav
+#WAVB4 7 piano_333.wav
+#WAVB5 7 piano_334.wav
+#WAVB6 7 piano_335.wav
+#WAVB7 7 piano_336.wav
+#WAVB8 7 piano_337.wav
+#WAVB9 7 piano_338.wav
+#WAVBA 7 piano_339.wav
+#WAVBB 7 piano_340.wav
+#WAVBC 7 piano_341.wav
+#WAVBD 7 piano_342.wav
+#WAVBE 7 piano_343.wav
+#WAVBF 7 piano_344.wav
+#WAVBG 7 piano_345.wav
+#WAVBH 7 piano_346.wav
+#WAVBI 7 piano_347.wav
+#WAVBJ 7 piano_348.wav
+#WAVBK 7 piano_349.wav
+#WAVBL 7 piano_350.wav
+#WAVBM 7 piano_351.wav
+#WAVBN 7 piano_352.wav
+#WAVBO 7 piano_353.wav
+#WAVBP 7 piano_354.wav
+#WAVBQ 7 piano_355.wav
+#WAVBR 7 piano_356.wav
+#WAVBS 7 piano_357.wav
+#WAVBT 7 piano_358.wav
+#WAVBU 7 piano_359.wav
+#WAVBV 7 piano_360.wav
+#WAVBW 7 piano_361.wav
+#WAVBX 7 piano_362.wav
+#WAVBY 7 piano_363.wav
+#WAVBZ 7 piano_364.wav
+#WAVC0 7 piano_365.wav
+#WAVC1 7 piano_366.wav
+#WAVC2 7 piano_367.wav
+#WAVC3 7 piano_368.wav
+#WAVC4 7 piano_369.wav
+#WAVC5 7 piano_370.wav
+#WAVC6 7 piano_371.wav
+#WAVC7 7 piano_372.wav
+#WAVC8 7 piano_373.wav
+#WAVC9 7 piano_374.wav
+#WAVCA 7 piano_375.wav
+#WAVCB 7 piano_376.wav
+#WAVCC 7 piano_377.wav
+#WAVCD 7 piano_378.wav
+#WAVCE 7 piano_379.wav
+#WAVCF 7 piano_380.wav
+#WAVCG 7 piano_381.wav
+#WAVCH 7 piano_382.wav
+#WAVCI 7 piano_383.wav
+#WAVCJ 7 piano_384.wav
+#WAVCK 7 piano_385.wav
+#WAVCL 7 piano_386.wav
+#WAVCM 7 piano_387.wav
+#WAVCN 7 piano_388.wav
+#WAVCO 7 piano_389.wav
+#WAVCP 7 piano_390.wav
+#WAVCQ 7 piano_391.wav
+#WAVCR 7 piano_392.wav
+#WAVCS 7 piano_393.wav
+#WAVCT 7 piano_394.wav
+#WAVCU 7 piano_395.wav
+#WAVCV 7 piano_396.wav
+#WAVCW 7 piano_397.wav
+#WAVCX 7 piano_398.wav
+#WAVCY 7 piano_399.wav
+#WAVCZ 7 piano_400.wav
+#WAVD0 7 piano_401.wav
+#WAVD1 7 piano_402.wav
+#WAVD2 7 piano_403.wav
+#WAVD3 7 piano_404.wav
+#WAVD4 7 piano_405.wav
+#WAVD5 7 piano_406.wav
+#WAVD6 7 piano_407.wav
+#WAVD7 7 piano_408.wav
+#WAVD8 7 piano_409.wav
+#WAVD9 7 piano_410.wav
+#WAVDA 7 piano_411.wav
+#WAVDB 7 piano_412.wav
+#WAVDC 7 piano_413.wav
+#WAVDD 7 piano_414.wav
+#WAVDE 7 piano_415.wav
+#WAVDF 7 piano_416.wav
+#WAVDG 7 piano_417.wav
+#WAVDH 7 piano_418.wav
+#WAVDI 7 piano_419.wav
+#WAVDJ 7 piano_420.wav
+#WAVDK 7 piano_421.wav
+#WAVDL 7 piano_422.wav
+#WAVDM 7 piano_423.wav
+#WAVDN 7 piano_424.wav
+#WAVDO 7 piano_425.wav
+#WAVDP 7 piano_426.wav
+#WAVDQ 7 piano_427.wav
+#WAVDR 7 piano_428.wav
+#WAVDS 7 piano_429.wav
+#WAVDT 7 piano_430.wav
+#WAVDU 7 piano_431.wav
+#WAVDV 7 piano_432.wav
+#WAVDW 7 piano_433.wav
+#WAVDX 7 piano_434.wav
+#WAVDY 7 piano_435.wav
+#WAVDZ 7 piano_436.wav
+#WAVE0 7 piano_437.wav
+#WAVE1 7 piano_438.wav
+#WAVE2 7 piano_439.wav
+#WAVE3 7 piano_440.wav
+#WAVE4 7 piano_441.wav
+#WAVE5 7 piano_442.wav
+#WAVE6 7 piano_443.wav
+#WAVE7 7 piano_444.wav
+#WAVE8 7 piano_445.wav
+#WAVE9 7 piano_446.wav
+#WAVEA 7 piano_447.wav
+#WAVEB 7 piano_448.wav
+#WAVEC 7 piano_449.wav
+#WAVED 7 piano_450.wav
+#WAVEE 7 piano_451.wav
+#WAVEF 7 piano_452.wav
+#WAVEG 7 piano_453.wav
+#WAVEH 7 piano_454.wav
+#WAVEI 7 piano_455.wav
+#WAVEJ 7 piano_456.wav
+#WAVEK 7 piano_457.wav
+#WAVEL 7 piano_458.wav
+#WAVEM 7 piano_459.wav
+#WAVEN 7 piano_460.wav
+#WAVEO 7 piano_461.wav
+#WAVEP 7 piano_462.wav
+#WAVEQ 7 piano_463.wav
+#WAVER 7 piano_464.wav
+#WAVES 7 piano_465.wav
+#WAVET 7 piano_466.wav
+#WAVEU 7 piano_467.wav
+#WAVEV 7 piano_468.wav
+#WAVEW 7 piano_469.wav
+#WAVEX 7 piano_470.wav
+#WAVEY 7 piano_471.wav
+#WAVEZ 7 piano_472.wav
+#WAVF0 7 piano_473.wav
+#WAVF1 7 piano_474.wav
+#WAVF2 7 piano_475.wav
+#WAVF3 7 piano_476.wav
+#WAVF4 7 piano_477.wav
+#WAVF5 7 piano_478.wav
+#WAVF6 7 piano_479.wav
+#WAVF7 7 piano_480.wav
+#WAVF8 7 piano_481.wav
+#WAVF9 7 piano_482.wav
+#WAVFA 7 piano_483.wav
+#WAVFB 7 piano_484.wav
+#WAVFC 7 piano_485.wav
+#WAVFD 7 piano_486.wav
+#WAVFE 7 piano_487.wav
+#WAVFF 7 piano_488.wav
+#WAVFG 7 piano_489.wav
+#WAVFH 7 piano_490.wav
+#WAVFI 7 piano_491.wav
+#WAVFJ 7 piano_492.wav
+#WAVFK 7 piano_493.wav
+#WAVFL 7 piano_494.wav
+#WAVFM 7 piano_495.wav
+#WAVFN 7 piano_496.wav
+#WAVFO 7 piano_497.wav
+#WAVFP 7 piano_498.wav
+#WAVFQ 7 piano_499.wav
+#WAVFR 7 piano_500.wav
+#WAVFS 7 piano_501.wav
+#WAVFT 7 piano_502.wav
+#WAVFU 7 piano_503.wav
+#WAVFV 7 piano_504.wav
+#WAVFW 7 piano_505.wav
+#WAVFX 7 piano_506.wav
+#WAVFY 7 piano_507.wav
+#WAVFZ 7 piano_508.wav
+#WAVG0 7 piano_509.wav
+#WAVG1 7 piano_510.wav
+#WAVG2 7 piano_511.wav
+#WAVG3 7 piano_512.wav
+#WAVG4 7 piano_513.wav
+#WAVG5 7 piano_514.wav
+#WAVG6 7 piano_515.wav
+#WAVG7 7 piano_516.wav
+#WAVG8 7 piano_517.wav
+#WAVG9 7 piano_518.wav
+#WAVGA 7 piano_519.wav
+#WAVGB 7 piano_520.wav
+#WAVGC 7 piano_521.wav
+#WAVGD 7 piano_522.wav
+#WAVGE 7 piano_523.wav
+#WAVGF 7 piano_524.wav
+#WAVGG 7 piano_525.wav
+#WAVGH 7 piano_526.wav
+#WAVGI 7 piano_527.wav
+#WAVGJ 7 piano_528.wav
+#WAVGK 7 piano_529.wav
+#WAVGL 7 piano_530.wav
+#WAVGM 7 piano_531.wav
+#WAVGN 7 piano_nerf_532.wav
+#WAVGO 7 piano_nerf_533.wav
+#WAVGP 7 piano_nerf_534.wav
+#WAVGQ 7 piano_nerf_535.wav
+#WAVGR 7 piano_nerf_536.wav
+#WAVGS 7 piano_nerf_537.wav
+#WAVGT 7 piano_nerf_538.wav
+#WAVGU 7 piano_nerf_539.wav
+#WAVGV 7 piano_nerf_540.wav
+#WAVGW 7 piano_nerf_541.wav
+#WAVGX 7 piano_nerf_542.wav
+#WAVGY 7 piano_nerf_543.wav
+#WAVGZ 7 piano_nerf_544.wav
+#WAVH0 7 piano_nerf_545.wav
+#WAVH1 7 piano_nerf_546.wav
+#WAVH2 7 piano_nerf_547.wav
+#WAVH3 7 piano_nerf_548.wav
+#WAVH4 7 piano_nerf_549.wav
+#WAVH5 7 piano_nerf_550.wav
+#WAVH6 7 piano_nerf_551.wav
+#WAVH7 7 piano_nerf_552.wav
+#WAVH8 7 piano_nerf_553.wav
+#WAVH9 7 piano_nerf_554.wav
+#WAVHA 7 piano_nerf_555.wav
+#WAVHB 7 piano_nerf_556.wav
+#WAVHC 7 piano_nerf_557.wav
+#WAVHD 7 piano_nerf_558.wav
+#WAVHE 7 piano_nerf_559.wav
+#WAVHF 7 piano_nerf_560.wav
+#WAVHG 7 piano_nerf_561.wav
+#WAVHH 7 piano_nerf_562.wav
+#WAVHI 7 piano_nerf_563.wav
+#WAVHJ 7 piano_nerf_564.wav
+#WAVHK 7 piano_nerf_565.wav
+#WAVHL 7 piano_nerf_566.wav
+#WAVHM 7 piano_nerf_567.wav
+#WAVHN 7 piano_nerf_568.wav
+#WAVHO 7 piano_nerf_569.wav
+#WAVHP 7 piano_nerf_570.wav
+#WAVHQ 7 piano_nerf_571.wav
+#WAVHR 7 piano_nerf_572.wav
+#WAVHS 7 piano_nerf_573.wav
+#WAVHT 7 piano_nerf_574.wav
+#WAVHU 7 piano_nerf_575.wav
+#WAVHV 7 piano_nerf_576.wav
+#WAVHW 7 piano_nerf_577.wav
+#WAVHX 7 piano_nerf_578.wav
+#WAVHY 7 piano_nerf_579.wav
+#WAVHZ 7 piano_nerf_580.wav
+#WAVI0 7 piano_nerf_581.wav
+#WAVI1 7 piano_nerf_582.wav
+#WAVI2 7 piano_nerf_583.wav
+#WAVI3 7 piano_nerf_584.wav
+#WAVI4 7 piano_nerf_585.wav
+#WAVI5 7 piano_nerf_586.wav
+#WAVI6 7 piano_nerf_587.wav
+#WAVI7 7 piano_nerf_588.wav
+#WAVI8 7 piano_nerf_589.wav
+#WAVI9 7 piano_nerf_590.wav
+#WAVIA 7 piano_nerf_591.wav
+#WAVIB 7 piano_nerf_592.wav
+#WAVIC 7 piano_nerf_593.wav
+#WAVID 7 piano_nerf_594.wav
+#WAVIE 7 piano_nerf_595.wav
+#WAVIF 7 piano_nerf_596.wav
+#WAVIG 7 piano_nerf_597.wav
+#WAVIH 7 piano_nerf_598.wav
+#WAVII 7 piano_nerf_599.wav
+#WAVIJ 7 piano_nerf_600.wav
+#WAVIK 7 piano_nerf_601.wav
+#WAVIL 7 piano_nerf_602.wav
+#WAVIM 7 piano_nerf_603.wav
+#WAVIN 7 piano_nerf_604.wav
+#WAVIO 7 piano_nerf_605.wav
+#WAVIP 7 piano_nerf_606.wav
+#WAVIQ 7 piano_nerf_607.wav
+#WAVIR 7 piano_nerf_608.wav
+#WAVIS 7 piano_nerf_609.wav
+#WAVIT 7 piano_nerf_610.wav
+#WAVIU 7 piano_nerf_611.wav
+#WAVIV 7 piano_nerf_612.wav
+#WAVIW 7 piano_nerf_613.wav
+#WAVIX 7 piano_nerf_614.wav
+#WAVIY 7 piano_nerf_615.wav
+#WAVIZ 7 piano_nerf_616.wav
+#WAVJ0 7 piano_nerf_617.wav
+#WAVJ1 7 piano_nerf_618.wav
+#WAVJ2 7 piano_nerf_619.wav
+#WAVJ3 7 piano_nerf_620.wav
+#WAVJ4 7 piano_nerf_621.wav
+#WAVJ5 7 piano_nerf_622.wav
+#WAVJ6 7 piano_nerf_623.wav
+#WAVJ7 7 piano_nerf_624.wav
+#WAVJ8 7 piano_nerf_625.wav
+#WAVJ9 7 piano_nerf_626.wav
+#WAVJA 7 piano_nerf_627.wav
+#WAVJB 7 piano_nerf_628.wav
+#WAVJC 7 piano_nerf_629.wav
+#WAVJD 7 piano_nerf_630.wav
+#WAVJE 7 piano_nerf_631.wav
+#WAVJF 7 piano_nerf_632.wav
+#WAVJG 7 piano_nerf_633.wav
+#WAVJH 7 piano_nerf_634.wav
+#WAVJI 7 piano_nerf_635.wav
+#WAVJJ 7 piano_nerf_636.wav
+#WAVJK 7 piano_nerf_637.wav
+#WAVJL 7 piano_nerf_638.wav
+#WAVJM 7 piano_nerf_639.wav
+#WAVJN 7 piano_nerf_640.wav
+#WAVJO 7 piano_nerf_641.wav
+#WAVJP 7 piano_nerf_642.wav
+#WAVJQ 7 piano_nerf_643.wav
+#WAVJR 7 piano_nerf_644.wav
+#WAVJS 7 piano_nerf_645.wav
+#WAVJT 7 piano_nerf_646.wav
+#WAVJU 7 piano_nerf_647.wav
+#WAVJV 7 piano_nerf_648.wav
+#WAVJW 7 piano_nerf_649.wav
+#WAVJX 7 piano_nerf_650.wav
+#WAVJY 7 piano_nerf_651.wav
+#WAVJZ 7 piano_nerf_652.wav
+#WAVK0 7 piano_nerf_653.wav
+#WAVK1 7 piano_nerf_654.wav
+#WAVK2 7 piano_nerf_655.wav
+#WAVK3 7 piano_nerf_656.wav
+#WAVK4 7 piano_nerf_657.wav
+#WAVK5 7 piano_nerf_658.wav
+#WAVK6 7 piano_nerf_659.wav
+#WAVK7 7 piano_nerf_660.wav
+#WAVK8 7 piano_nerf_661.wav
+#WAVK9 7 piano_nerf_662.wav
+#WAVKA 7 piano_nerf_663.wav
+#WAVKB 7 piano_nerf_664.wav
+#WAVKC 7 piano_nerf_665.wav
+#WAVKD 7 piano_nerf_666.wav
+#WAVKE 7 piano_nerf_667.wav
+#WAVKF 7 piano_nerf_668.wav
+#WAVKG 7 piano_nerf_669.wav
+#WAVKH 7 piano_nerf_670.wav
+#WAVKI 7 piano_nerf_671.wav
+#WAVKJ 7 piano_nerf_672.wav
+#WAVKK 7 piano_nerf_673.wav
+#WAVKL 7 piano_nerf_674.wav
+#WAVKM 7 piano_nerf_675.wav
+#WAVKN 7 piano_nerf_676.wav
+#WAVKO 7 piano_nerf_677.wav
+#WAVKP 7 piano_nerf_678.wav
+#WAVKQ 7 piano_nerf_679.wav
+#WAVKR 7 piano_nerf_680.wav
+#WAVKS 7 piano_nerf_681.wav
+#WAVKT 7 piano_nerf_682.wav
+#WAVKU 7 piano_nerf_683.wav
+#WAVKV 7 piano_nerf_684.wav
+#WAVKW 7 piano_nerf_685.wav
+#WAVKX 7 piano_nerf_686.wav
+#WAVKY 7 piano_nerf_687.wav
+#WAVKZ 7 piano_nerf_688.wav
+#WAVL0 7 piano_nerf_689.wav
+#WAVL1 7 piano_nerf_690.wav
+#WAVL2 7 piano_nerf_691.wav
+#WAVL3 7 piano_nerf_692.wav
+#WAVL4 7 piano_nerf_693.wav
+#WAVL5 7 piano_nerf_694.wav
+#WAVL6 7 piano_nerf_695.wav
+#WAVL7 7 piano_nerf_696.wav
+#WAVL8 7 piano_nerf_697.wav
+#WAVL9 7 piano_nerf_698.wav
+#WAVLA 7 piano_nerf_699.wav
+#WAVLB 7 piano_nerf_700.wav
+#WAVLC 7 piano_nerf_701.wav
+#WAVLD 7 piano_nerf_702.wav
+#WAVLE 7 piano_nerf_703.wav
+#WAVLF 7 piano_nerf_704.wav
+#WAVLG 7 piano_nerf_705.wav
+#WAVLH 7 piano_nerf_706.wav
+#WAVLI 7 piano_nerf_707.wav
+#WAVLJ 7 piano_nerf_708.wav
+#WAVLK 7 piano_nerf_709.wav
+#WAVLL 7 piano_nerf_710.wav
+#WAVLM 7 piano_nerf_711.wav
+#WAVLN 7 piano_nerf_712.wav
+#WAVLO 7 piano_nerf_713.wav
+#WAVLP 7 piano_nerf_714.wav
+#WAVLQ 7 piano_nerf_715.wav
+#WAVLR 7 piano_nerf_716.wav
+#WAVLS 7 piano_nerf_717.wav
+#WAVLT 7 piano_nerf_718.wav
+#WAVLU 7 piano_nerf_719.wav
+#WAVLV 7 piano_nerf_720.wav
+#WAVLW 7 piano_nerf_721.wav
+#WAVLX 7 piano_nerf_722.wav
+#WAVLY 7 piano_nerf_723.wav
+#WAVLZ 7 piano_nerf_724.wav
+#WAVM0 7 piano_nerf_725.wav
+#WAVM1 7 piano_nerf_726.wav
+#WAVM2 7 piano_nerf_727.wav
+#WAVM3 7 piano_nerf_728.wav
+#WAVM4 7 piano_nerf_729.wav
+#WAVM5 7 piano_nerf_730.wav
+#WAVM6 7 piano_nerf_731.wav
+#WAVM7 7 piano_nerf_732.wav
+#WAVM8 7 piano_nerf_733.wav
+#WAVM9 7 piano_nerf_734.wav
+#WAVMA 7 piano_nerf_735.wav
+#WAVMB 7 piano_nerf_736.wav
+#WAVMC 7 piano_nerf_737.wav
+#WAVMD 7 piano_nerf_738.wav
+#WAVME 7 piano_nerf_739.wav
+#WAVMF 7 piano_nerf_740.wav
+#WAVMG 7 piano_nerf_741.wav
+#WAVMH 7 piano_nerf_742.wav
+#WAVMI 7 piano_nerf_743.wav
+#WAVMJ 7 piano_nerf_744.wav
+#WAVMK 7 piano_nerf_745.wav
+#WAVML 7 piano_nerf_746.wav
+#WAVMM 7 piano_nerf_747.wav
+#WAVMN 7 piano_nerf_748.wav
+#WAVMO 7 piano_nerf_749.wav
+#WAVMP 7 piano_nerf_750.wav
+#WAVMQ 7 piano_nerf_751.wav
+#WAVMR 7 piano_nerf_752.wav
+#WAVMS 7 piano_nerf_753.wav
+#WAVMT 7 piano_nerf_754.wav
+#WAVMU 7 piano_nerf_755.wav
+#WAVMV 7 piano_nerf_756.wav
+#WAVMW 7 piano_nerf_757.wav
+#WAVMX 7 piano_nerf_758.wav
+#WAVMY 7 piano_nerf_759.wav
+#WAVMZ 7 piano_nerf_760.wav
+#WAVN0 7 piano_nerf_761.wav
+#WAVN1 7 piano_nerf_762.wav
+#WAVN2 7 piano_nerf_763.wav
+#WAVN3 7 piano_nerf_764.wav
+#WAVN4 7 piano_nerf_765.wav
+#WAVN5 7 piano_nerf_766.wav
+#WAVN6 7 piano_nerf_767.wav
+#WAVN7 7 piano_nerf_768.wav
+#WAVN8 7 piano_nerf_769.wav
+#WAVN9 7 piano_nerf_770.wav
+#WAVNA 7 piano_nerf_771.wav
+#WAVNB 7 piano_nerf_772.wav
+#WAVNC 11 crash_000.wav
+#WAVND 11 crash_002.wav
+#WAVNE 11 crash_004.wav
+#WAVNF 11 crash_006.wav
+#WAVNG 12 bgm_000.wav
+#WAVNH 12 bgm_001.wav
+#WAVNI 7 piano_540.wav
+#WAVNJ 7 piano_541.wav
+#WAVNK 7 piano_542.wav
+#WAVNL 7 piano_543.wav
+#WAVNM 7 piano_544.wav
+#WAVNN 7 piano_545.wav
+#WAVNO 7 piano_546.wav
+#WAVNP 7 piano_547.wav
+#WAVNQ 7 piano_548.wav
+#WAVNR 7 piano_549.wav
+#WAVNS 7 piano_550.wav
+#WAVNT 7 piano_551.wav
+#WAVNU 7 piano_552.wav
+#WAVNV 7 piano_553.wav
+#WAVNW 7 piano_554.wav
+#WAVNX 7 piano_555.wav
+#WAVNY 7 piano_556.wav
+#WAVNZ 7 piano_557.wav
+#WAVO0 7 piano_558.wav
+#WAVO1 7 piano_559.wav
+#WAVO2 7 piano_560.wav
+#WAVO3 7 piano_561.wav
+#WAVO4 7 piano_562.wav
+#WAVO5 7 piano_563.wav
+#WAVO6 7 piano_564.wav
+#WAVO7 7 piano_565.wav
+#WAVO8 7 piano_566.wav
+#WAVO9 7 piano_567.wav
+#WAVOA 7 piano_568.wav
+#WAVOB 7 piano_569.wav
+#WAVOC 7 piano_570.wav
+#WAVOD 7 piano_571.wav
+#WAVOE 7 piano_572.wav
+#WAVOF 7 piano_573.wav
+#WAVOG 7 piano_574.wav
+#WAVOH 7 piano_575.wav
+#WAVOI 7 piano_576.wav
+#WAVOJ 7 piano_577.wav
+#WAVOK 7 piano_578.wav
+#WAVOL 7 piano_579.wav
+#WAVOM 7 piano_580.wav
+#WAVON 7 piano_581.wav
+#WAVOO 7 piano_582.wav
+#WAVOP 7 piano_583.wav
+#WAVOQ 7 piano_584.wav
+#WAVOR 7 piano_585.wav
+#WAVOS 7 piano_586.wav
+#WAVOT 7 piano_587.wav
+#WAVOU 7 piano_588.wav
+#WAVOV 7 piano_589.wav
+#WAVOW 7 piano_590.wav
+#WAVOX 7 piano_591.wav
+#WAVOY 7 piano_592.wav
+#WAVOZ 7 piano_593.wav
+#WAVP0 7 piano_594.wav
+#WAVP1 7 piano_595.wav
+#WAVP2 7 piano_596.wav
+#WAVP3 7 piano_597.wav
+#WAVP4 7 piano_598.wav
+#WAVP5 7 piano_599.wav
+#WAVP6 7 piano_600.wav
+#WAVP7 7 piano_601.wav
+#WAVP8 7 piano_602.wav
+#WAVP9 7 piano_603.wav
+#WAVPA 7 piano_604.wav
+#WAVPB 7 piano_605.wav
+#WAVPC 7 piano_606.wav
+#WAVPD 7 piano_607.wav
+#WAVPE 7 piano_608.wav
+#WAVPF 7 piano_609.wav
+#WAVPG 7 piano_610.wav
+#WAVPH 7 piano_611.wav
+#WAVPI 7 piano_612.wav
+#WAVPJ 7 piano_613.wav
+#WAVPK 7 piano_614.wav
+#WAVPL 7 piano_615.wav
+#WAVPM 7 piano_616.wav
+#WAVPN 7 piano_617.wav
+#WAVPO 7 piano_618.wav
+#WAVPP 7 piano_619.wav
+#WAVPQ 7 piano_620.wav
+#WAVPR 7 piano_621.wav
+#WAVPS 7 piano_622.wav
+#WAVPT 7 piano_623.wav
+#WAVPU 7 piano_624.wav
+#WAVPV 7 piano_625.wav
+#WAVPW 7 piano_626.wav
+#WAVPX 7 piano_627.wav
+#WAVPY 7 piano_628.wav
+#WAVPZ 7 piano_629.wav
+#WAVQ0 7 piano_630.wav
+#WAVQ1 7 piano_631.wav
+#WAVQ2 7 piano_632.wav
+#WAVQ3 7 piano_633.wav
+#WAVQ4 7 piano_634.wav
+#WAVQ5 7 piano_635.wav
+#WAVQ6 7 piano_636.wav
+#WAVQ7 7 piano_637.wav
+#WAVQ8 7 piano_638.wav
+#WAVQ9 7 piano_639.wav
+#WAVQA 7 piano_640.wav
+#WAVQB 7 piano_641.wav
+#WAVQC 7 piano_642.wav
+#WAVQD 7 piano_643.wav
+#WAVQE 7 piano_644.wav
+#WAVQF 7 piano_645.wav
+#WAVQG 7 piano_646.wav
+#WAVQH 7 piano_647.wav
+#WAVQI 7 piano_648.wav
+#WAVQJ 7 piano_649.wav
+#WAVQK 7 piano_650.wav
+#WAVQL 7 piano_651.wav
+#WAVQM 7 piano_652.wav
+#WAVQN 7 piano_653.wav
+#WAVQO 7 piano_654.wav
+#WAVQP 7 piano_655.wav
+#WAVQQ 7 piano_656.wav
+#WAVQR 7 piano_657.wav
+#WAVQS 7 piano_658.wav
+#WAVQT 7 piano_659.wav
+#WAVQU 7 piano_660.wav
+#WAVQV 7 piano_661.wav
+#WAVQW 7 piano_662.wav
+#WAVQX 7 piano_663.wav
+#WAVQY 7 piano_664.wav
+#WAVQZ 7 piano_665.wav
+#WAVR0 7 piano_666.wav
+#WAVR1 7 piano_667.wav
+#WAVR2 7 piano_668.wav
+#WAVR3 7 piano_669.wav
+#WAVR4 7 piano_670.wav
+#WAVR5 7 piano_671.wav
+#WAVR6 7 piano_672.wav
+#WAVR7 7 piano_673.wav
+#WAVR8 7 piano_674.wav
+#WAVR9 7 piano_675.wav
+#WAVRA 7 piano_676.wav
+#WAVRB 7 piano_677.wav
+#WAVRC 7 piano_678.wav
+#WAVRD 7 piano_679.wav
+#WAVRE 7 piano_680.wav
+#WAVRF 7 piano_681.wav
+#WAVRG 7 piano_682.wav
+#WAVRH 7 piano_683.wav
+#WAVRI 7 piano_684.wav
+#WAVRJ 7 piano_685.wav
+#WAVRK 7 piano_686.wav
+#WAVRL 7 piano_687.wav
+#WAVRM 7 piano_688.wav
+#WAVRN 7 piano_689.wav
+#WAVRO 7 piano_690.wav
+#WAVRP 7 piano_691.wav
+#WAVRQ 7 piano_692.wav
+#WAVRR 7 piano_693.wav
+#WAVRS 7 piano_694.wav
+#WAVRT 7 piano_695.wav
+#WAVRU 7 piano_696.wav
+#WAVRV 7 piano_697.wav
+#WAVRW 7 piano_698.wav
+#WAVRX 7 piano_699.wav
+#WAVRY 7 piano_700.wav
+#WAVRZ 7 piano_701.wav
+#WAVS0 7 piano_702.wav
+#WAVS1 7 piano_703.wav
+#WAVS2 7 piano_704.wav
+#WAVS3 7 piano_705.wav
+#WAVS4 7 piano_706.wav
+#WAVS5 7 piano_707.wav
+#WAVS6 7 piano_708.wav
+#WAVS7 7 piano_709.wav
+#WAVS8 7 piano_710.wav
+#WAVS9 7 piano_711.wav
+#WAVSA 7 piano_712.wav
+#WAVSB 7 piano_713.wav
+#WAVSC 7 piano_714.wav
+#WAVSD 7 piano_715.wav
+#WAVSE 7 piano_716.wav
+#WAVSF 7 piano_717.wav
+#WAVSG 7 piano_718.wav
+#WAVSH 7 piano_719.wav
+#WAVSI 7 piano_720.wav
+#WAVSJ 7 piano_721.wav
+#WAVSK 7 piano_722.wav
+#WAVSL 7 piano_723.wav
+#WAVSM 7 piano_724.wav
+#WAVSN 7 piano_725.wav
+#WAVSO 7 piano_726.wav
+#WAVSP 7 piano_727.wav
+#WAVSQ 7 piano_728.wav
+#WAVSR 7 piano_729.wav
+#WAVSS 7 piano_730.wav
+#WAVST 7 piano_731.wav
+#WAVSU 7 piano_732.wav
+#WAVSV 7 piano_733.wav
+#WAVSW 7 piano_734.wav
+#WAVSX 7 piano_735.wav
+#WAVSY 7 piano_736.wav
+#WAVSZ 7 piano_737.wav
+#WAVT0 7 piano_738.wav
+#WAVT1 7 piano_739.wav
+#WAVT2 7 piano_740.wav
+#WAVT3 7 piano_741.wav
+#WAVT4 7 piano_742.wav
+#WAVT5 7 piano_743.wav
+#WAVT6 7 piano_744.wav
+#WAVT7 7 piano_745.wav
+#WAVT8 7 piano_746.wav
+#WAVT9 7 piano_747.wav
+#WAVTA 7 piano_748.wav
+#WAVTB 7 piano_749.wav
+#WAVTC 7 piano_750.wav
+#WAVTD 7 piano_751.wav
+#WAVTE 7 piano_752.wav
+#WAVTF 7 piano_753.wav
+#WAVTG 7 piano_754.wav
+#WAVTH 7 piano_755.wav
+#WAVTI 7 piano_756.wav
+#WAVTJ 7 piano_757.wav
+#WAVTK 7 piano_758.wav
+#WAVTL 7 piano_759.wav
+#WAVTM 7 piano_760.wav
+#WAVTN 7 piano_761.wav
+#WAVTO 7 piano_762.wav
+#WAVTP 7 piano_763.wav
+#WAVTQ 7 piano_764.wav
+#WAVTR 7 piano_765.wav
+#WAVTS 7 piano_766.wav
+#WAVTT 7 piano_767.wav
+#WAVTU 7 piano_768.wav
+#WAVTV 7 piano_769.wav
+#WAVTW 7 piano_770.wav
+#WAVTX 7 piano_771.wav
+#WAVTY 7 piano_772.wav
+#WAVTZ 7 piano_773.wav
+#WAVU0 7 piano_774.wav
+#WAVU1 7 piano_775.wav
+#WAVU2 7 piano_776.wav
+#WAVU3 7 piano_777.wav
+#WAVU4 7 piano_778.wav
+#WAVU5 7 piano_779.wav
+#WAVZZ adofaireference.ogg
+#BMP01 _bga.wmv
+#BPM01 924.238
+#BPM02 462.119
+
+
+*---------------------- EXPANSION FIELD
+#LNMODE 1
+#PREVIEW preview.ogg
+
+
+
+
+*---------------------- MAIN DATA FIELD
+
+
+
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:00
+#00101:NG
+#00104:01
+#00111:01
+#00113:001W0000
+#00114:001X
+#00116:NC
+#00118:1V00001Y
+
+#00211:00010000
+#00214:0021
+#00215:00200022
+#00219:1Z
+
+#00311:01
+#00312:0025
+#00313:00240000
+#00314:23000026
+
+#00411:01010101
+#00413:2729
+#00414:00280000
+#00418:0000002A
+
+#00513:002C0000
+#00515:2B00002E
+#00518:002D
+
+#00611:01000001
+#00613:2F00002I
+#00615:002H
+#00618:002G0000
+
+#00711:0001000001000001
+#00713:002L
+#00715:002K0000
+#00718:2J00002M
+
+#00811:00010100
+#00813:002O0000
+#00814:002P
+#00815:2N
+#00818:0000002Q
+
+#00911:00000001
+#00915:0000002U
+#00918:002S0000
+#00919:2R2T
+
+#01011:0001
+#01013:0000002Y
+#01014:2V
+#01015:002X
+#01018:002W0000
+
+#01111:00000101
+#01112:2Z
+#01113:00300000
+#01114:0031
+#01119:00000032
+
+#01211:01010000
+#01213:33000036
+#01215:0035
+#01216:00NC0000
+#01218:00340000
+
+#01313:0039
+#01315:00380000
+#01318:3700003A
+
+#01413:003D
+#01414:003C0000
+#01415:3B00003E
+
+#01513:003G0000
+#01515:003H
+#01518:3F00003I
+
+#01611:0707
+#01612:00170017
+#01614:3J
+#01615:003K0000
+#01616:ND
+#01618:00003L3M
+
+#01711:0707
+#01712:00170017
+#01718:3N3O3P3Q
+
+#01811:0707
+#01812:00170017
+#01814:003S000000000000
+#01815:0000003U0000003Y
+#01818:3R003T00003W0000
+#01819:00003V3X
+
+#01911:0800000800000700
+#01912:00180000
+#01913:0000000000000046
+#01914:0000004200000000
+#01915:00410045
+#01918:3Z43
+#01919:0040000000440000
+
+#02011:00070007
+#02012:1717
+#02013:0000004D
+#02014:004800004B000000
+#02015:0000004A0000004E
+#02018:47000000004C0000
+#02019:00490000
+
+#02111:00070007
+#02112:1717
+#02114:004G0000004K004M
+#02115:0000004I00000000
+#02118:4F004J4L
+#02119:004H0000
+
+#02211:00070009
+#02212:1717
+#02214:004O000000000000
+#02215:0000004Q004S004U
+#02218:4N
+#02219:004P4R4T
+
+#02311:090A0700
+#02312:00000017
+#02313:00000000000A000A0000000000000000
+#02314:0000000A00000000
+#02316:00ND
+#02318:4V4X4Z51
+#02319:004W004Y00500052
+
+#02411:0707
+#02412:00170017
+#02413:0057
+#02414:0054000000000000
+#02415:5300000000580000
+#02418:000000560000005A
+#02419:00550059
+
+#02511:07000908
+#02512:00170000
+#02513:005F
+#02514:5B000000005G0000
+#02515:00005D000000005I
+#02518:0000005E00000000
+#02519:005C000000005H00
+
+#02611:0008000008000008
+#02612:1819
+#02614:00005L5M00000000
+#02615:005N
+#02618:5J00005P
+#02619:005K0000005O005Q
+
+#02711:00070007
+#02712:1A17
+#02713:00000000005W0000
+#02714:00005T005V00005Y
+#02718:5R00005U00005X00
+#02719:005S000000000000
+
+#02811:00070007
+#02812:1717
+#02813:5Z00006200006500
+#02814:0000610000640000
+#02815:0000000000000066
+#02818:0060000063000000
+
+#02911:0007000B
+#02912:1717
+#02913:000000000000000B
+#02914:67
+#02915:0069006D
+#02918:006800006B00006E
+#02919:0000006A006C0000
+
+#03011:0C0A0A6L
+#03013:0000000000000000000000000000000A00000000000A0000000000000D000000000000000D000000000000000D000000
+#03014:0000000A00000000
+#03015:0000006G00000000000000006J0000000D0000000D000000
+#03018:0000006I00000000
+#03019:6F006H00006K006M
+
+#03114:006O000000006T6U
+#03115:00006P6Q00000000
+#03116:ND
+#03118:6N
+#03119:000000006R6S0000
+#03151:0Z0Z00000Z0Z0000
+#03152:1B1B00001B1B0000
+
+#03213:00006X6Y00000000
+#03215:000000006Z700000
+#03218:6V6W000000000000
+#03219:0000000000007172
+#03251:0Z0Z00000Z0Z0000
+#03252:1B1B00001B1B0000
+
+#03318:7374000077780000
+#03319:000075760000797A
+#03351:0Z0Z00000Z0Z0000
+#03352:1B1B00001B1B0000
+
+#03414:00007D7E00007H7I
+#03415:7B7C00007F7G0000
+#03451:1010001010001111
+#03452:1B1B000000001B1B
+
+#03513:000000007N7O0000
+#03514:0000000000007P7Q
+#03515:00007L7M00000000
+#03518:7J7K000000000000
+#03551:00000Z0Z00000Z0Z
+#03552:00001B1B00001B1B
+
+#03613:7R7S000000000000
+#03614:00007T7U00000000
+#03618:0000000000007X7Y
+#03619:000000007V7W0000
+#03651:00000Z0Z00000Z0Z
+#03652:00001B1B00001B1B
+
+#03711:00000012
+#03712:0000001B
+#03713:0000000000000012
+#03714:00000085
+#03715:0000818200000086
+#03718:0000000083840000
+#03719:7Z80000000000000
+#03751:00000Z0Z00000000
+#03752:00001B1B00000000
+
+#03811:12120000
+#03813:0012001200008D00
+#03814:00000000008C0000
+#03815:0088008A00000000
+#03816:00ND
+#03818:008B
+#03819:870089000000008E
+#03851:000000000Z0Z0000
+#03852:000000001B1B0000
+
+#03914:00008H8I00000000
+#03915:8F8G000000000000
+#03918:000000008J8K0000
+#03919:0000000000008L8M
+#03951:0Z0Z00000Z0Z0000
+#03952:1B1B00001B1B0000
+
+#04013:00008P8Q00000000
+#04015:8N8O000000000000
+#04018:000000008R8S0000
+#04019:0000000000008T8U
+#04051:1010001010001010
+#04052:1B1B00001B1B0000
+
+#04114:00008X8Y00000000
+#04115:8V8W000000009192
+#04118:000000008Z900000
+#04151:0010100010100010
+#04152:1B1B00001B1B0000
+
+#04213:0000000097980000
+#04215:0000959600000000
+#04218:939400000000999A
+#04251:1000111100000Z0Z
+#04252:00001B1B00001B1B
+
+#04315:00009D9E00009H9I
+#04318:000000009F9G0000
+#04319:9B9C000000000000
+#04351:00000Z0Z00000Z0Z
+#04352:00001B1B00001B1B
+
+#04411:00000012
+#04412:0000001B
+#04413:0000000000000012
+#04414:9J9K000000009P00
+#04415:00009L9M0000000F
+#04418:000000009N9O009Q
+#04419:0000000E
+#04451:00000Z0Z00000000
+#04452:00001B1B00000000
+
+#04511:12131212
+#04512:9R000000001300009V00000000009Y00
+#04513:0000001200000000009U0000000000120000000000000N00
+#04514:009S0013009W0000
+#04515:0000000H00000000000J00000000000L000000000N000000
+#04518:000000009T000013000000009X000000
+#04519:0G0I0K0M
+
+#04611:0Q0Q
+#04612:0000000R0T0V0000000R0T0V
+#04613:000000000000000S000U000W000000000000000S000U000W
+#04614:000000AAAB00000000000000000000AM
+#04615:00A8A90000ACAD000000000000AKAL00
+#04616:NC170017
+#04618:A7000000000000AEAF0000AIAJ000000
+#04619:000000000000000000AGAH0000000000
+
+#04711:0Q0Q
+#04712:0000000R0T0V0000000R0T0V
+#04713:000000000000000S000U000W000000000000000S000U000W
+#04714:AN00000000000000000000AYAZ000000
+#04715:00AOAP000000000000AWAX0000B0B100
+#04716:00170017
+#04718:000000AQAR0000AUAV000000000000B2
+#04719:0000000000ASAT000000000000000000
+
+#04811:0Q0Q
+#04812:0000000R0T0V0000000R0T0V
+#04813:000000000000000S000U000W000000000000000S000U000W
+#04814:00000000000000BABB000000000000BI
+#04815:0000000000B8B90000BCBD0000BGBH00
+#04816:00170017
+#04818:B30000B6B7000000000000BEBF000000
+#04819:00B4B500000000000000000000000000
+
+#04911:0Q000Q0Q
+#04912:0000000R0T0V000000000000
+#04913:000000000000000S000U000W000000000000000000000000
+#04914:BJ00000000000000000000BUBV0000BY
+#04915:00BKBL000000000000BSBT0000BWBX00
+#04916:00170000
+#04918:000000BMBN0000BQBR00000000000000
+#04919:0000000000BOBP000000000000000000
+
+#05011:000Q000Q
+#05012:0R0T0V0000000R0T0V000000
+#05013:000S000U000W000000000000000S000U000W000000000000
+#05014:BZ00000000000000000000CACB000000
+#05015:00C0C1000000000000C8C90000CCCD00
+#05016:1717
+#05018:000000C2C30000C6C7000000000000CE
+#05019:0000000000C4C5000000000000000000
+
+#05111:000Q000Q
+#05112:0R0T0V0000000R0T0V000000
+#05113:000S000U000W000000000000000S000U000W000000000000
+#05114:00000000000000CMCN000000000000CU
+#05115:0000000000CKCL000000000000CSCT00
+#05116:1717
+#05118:CF0000CICJ000000000000CQCR000000
+#05119:00CGCH000000000000COCP0000000000
+
+#05211:000Q0000
+#05212:0R0T0V0000000Q0000000000
+#05213:000S000U000W0000000000000000000000000Q0000000000
+#05214:CV000000000000D2D3000000000000DA
+#05215:0000000000D0D10000D4D50000000000
+#05216:17
+#05218:000000CYCZ000000000000D6D7000000
+#05219:00CWCX00000000000000000000D8D900
+
+#05311:000Q
+#05312:0000000Q00000000000R0T0V
+#05313:0Q0000000000000000000000000000000000000S000U000W
+#05314:DB000000000000DIDJ00000000000000
+#05315:00DCDD000000000000DKDL0000000000
+#05316:0000NC17
+#05318:000000DEDF000000000000DMDN0000DQ
+#05319:0000000000DGDH000000000000DODP00
+
+#05411:0Q0Q
+#05412:0000000R0T0V0000000R0T0V
+#05413:000000000000000S000U000W000000000000000S000U000W
+#05414:0000000000DWDX000000000000000000
+#05415:00DSDT000000000000E0E10000E4E500
+#05416:00170017
+#05418:DR0000DUDV0000DYDZ0000E2E30000E6
+
+#05511:0Q0Q
+#05512:0000000R0T0V0000000R0T0V
+#05513:000000000000000S000U000W000000000000000S000U000W
+#05515:00E8E90000ECED0000EGEH0000EKEL00
+#05516:00170017
+#05518:E70000EAEB0000EEEF0000EIEJ0000EM
+
+#05611:0Q0Q
+#05612:0000000R0T0V0000000R0T0V
+#05613:000000000000000S000U000W000000000000000S000U000W
+#05615:000000000000000000EWEX0000F0F100
+#05616:00170017
+#05618:EN0000EQER0000EUEV0000EYEZ0000F2
+#05619:00EOEP0000ESET000000000000000000
+
+#05711:0Q000Q00000Q0000
+#05712:0000000000000000000000000R000T0000000000000R000T
+#05713:000000000000000000000000000S00000000000000000S00
+#05714:0000000000F8F9000000000000000000
+#05715:00F4F5000000000000FCFD00000000FI
+#05716:0000000018000018
+#05718:F30000F6F70000FAFB0000FEFF000000
+#05719:00000000000000000000000000FGFH00
+
+#05811:0Q00000Q00000Q00
+#05812:0000000000000R000T0000000000000R000T000000000000
+#05813:000000000000000S00000000000000000S00000000000000
+#05814:00FKFL00000000FQFR000000000000FY
+#05815:FJ0000000000000000FSFT0000000000
+#05816:0000180000180000
+#05818:0000000000FOFP00000000FUFV000000
+#05819:000000FMFN0000000000000000FWFX00
+
+#05911:000Q00000Q00000Q
+#05912:0R000T0000000000000R000T0000000000000R000T000000
+#05913:000S00000000000000000S00000000000000000S00000000
+#05914:FZ00000000G4G5000000000000000000
+#05915:00G0G100000000G6G700000000GCGD00
+#05916:1800001800001800
+#05918:000000000000000000G8G900000000GE
+#05919:000000G2G3000000000000GAGB000000
+
+#06011:00000Q00000Q0000
+#06012:0000000R000T0000000000000R000T0000000000000R000T
+#06013:000000000S00000000000000000S00000000000000000S00
+#06014:000000GIGJ0000GM9Z000000000000A6
+#06015:0000000000GKGL0000A0A10000000000
+#06016:0018000018000018
+#06018:GF00000000000000000000A2A3000000
+#06019:00GGGH00000000000000000000A4A500
+
+#06111:0O0O0Q00
+#06112:0000000000000000000R0T0V
+#06113:120000000000120000000000000000000000000S000U000W
+#06114:NI0000NLNM0000NPNQ00000000000000
+#06115:00001200000012000000000000NVNW00
+#06116:0000NC17
+#06118:00NJNK0000NNNO00000000NTNU0000NX
+#06119:00000O0000000O0000NRNS0000000000
+
+#06211:0Q0Q
+#06212:0000000R0T0V0000000R0T0V
+#06213:000000000000000S000U000W000000000000000S000U000W
+#06216:00170017
+#06218:NY0000O1O20000O5O60000O9OA0000OD
+#06219:00NZO00000O3O40000O7O80000OBOC00
+
+#06311:0Q0Q
+#06312:0000000R0T0V0000000R0T0V
+#06313:000000000000000S000U000W000000000000000S000U000W
+#06314:0000000000OJOK000000000000000000
+#06315:00OFOG000000000000ONOO0000000000
+#06316:00170017
+#06318:OE0000OHOI0000OLOM0000OPOQ0000OT
+#06319:00000000000000000000000000OROS00
+
+#06411:0Q000Q0Q
+#06412:0000000R0T0V000000000000
+#06413:000000000000000S000U000W000000000000000000000000
+#06414:00OVOW0000OZP0000000000000000000
+#06415:00000000000000000000000000P7P800
+#06416:00170000
+#06418:OU0000OXOY0000P1P20000P5P60000P9
+#06419:000000000000000000P3P40000000000
+
+#06511:000Q000Q
+#06512:0R0T0V0000000R0T0V000000
+#06513:000S000U000W000000000000000S000U000W000000000000
+#06514:0000000000PFPG000000000000000000
+#06515:000000000000000000PJPK0000000000
+#06516:1717
+#06518:PA0000PDPE0000PHPI0000PLPM0000PP
+#06519:00PBPC00000000000000000000PNPO00
+
+#06611:000Q000Q
+#06612:0R0T0V0000000R0T0V000000
+#06613:000S000U000W000000000000000S000U000W000000000000
+#06614:000000PTPU0000000000000000Q3Q400
+#06615:00PRPS000000000000PZQ00000000000
+#06616:1717
+#06618:PQ00000000PVPW0000000000000000Q5
+#06619:00000000000000PXPY0000Q1Q2000000
+
+#06711:000Q0000
+#06712:0R0T0V0000000Q0000000000
+#06713:000S000U000W0000000000000000000000000Q0000000000
+#06714:00000000000000QDQE00000000000000
+#06715:00Q7Q8000000000000QFQG00000000QL
+#06716:17
+#06718:Q600000000QBQC000000000000QJQK00
+#06719:000000Q9QA000000000000QHQI000000
+
+#06811:000Q
+#06812:0000000Q00000000000R0T0V
+#06813:0Q0000000000000000000000000000000000000S000U000W
+#06814:00000000000000QTQU00000000000000
+#06815:QM00000000QRQS0000000000000000R1
+#06816:0000NC17
+#06818:00QNQO000000000000QVQW0000QZR000
+#06819:000000QPQQ000000000000QXQY000000
+
+#06911:0Q0Q
+#06912:0000000R0T0V0000000R0T0V
+#06913:000000000000000S000U000W000000000000000S000U000W
+#06915:R20000R5R60000R9RA0000RDRE000000
+#06916:00170017
+#06918:00R3R40000R7R80000RBRC0000RFRG00
+#06919:000000000000000000000000000000RH
+
+#07011:0Q0Q
+#07012:0000000R0T0V0000000R0T0V
+#07013:000000000000000S000U000W000000000000000S000U000W
+#07016:00170017
+#07018:00RJRK0000RNRO0000RRRS0000RVRW00
+#07019:RI0000RLRM0000RPRQ0000RTRU0000RX
+
+#07111:0Q0Q
+#07112:0000000R0T0V0000000R0T0V
+#07113:000000000000000S000U000W000000000000000S000U000W
+#07114:0000000000S3S4000000000000000000
+#07115:000000S1S20000S5S6000000000000SD
+#07116:00170017
+#07118:00RZS0000000000000S7S80000SBSC00
+#07119:RY00000000000000000000S9SA000000
+
+#07211:0Q000Q00000Q0000
+#07212:0000000000000000000000000R000T0000000000000R000T
+#07213:000000000000000000000000000S00000000000000000S00
+#07214:00SFSG00000000000000000000SRSS00
+#07215:SE0000SHSI000000000000SPSQ0000ST
+#07216:0000000018000018
+#07218:0000000000SJSK0000SNSO0000000000
+#07219:00000000000000SLSM00000000000000
+
+#07311:0Q00000Q00000Q00
+#07312:0000000000000R000T0000000000000R000T000000000000
+#07313:000000000000000S00000000000000000S00000000000000
+#07314:0000000000000000000000T5T6000000
+#07315:SU000000000000T1T200000000000000
+#07316:0000180000180000
+#07318:00SVSW0000SZT00000T3T40000T7T800
+#07319:000000SXSY00000000000000000000T9
+
+#07411:000Q00000O000O00
+#07412:0R000T0000000000000R000T000000000000000000000000
+#07413:000S00000000000000000S000000000O00000000000O0000
+#07415:000000TDTE0000000000000000000000
+#07416:1800001800000000
+#07418:00TBTC0000TFTG000000000000000000
+#07419:TA000000000000THTITJTKTLTMTNTOTP
+
+#07511:0O00000000000O00000000000P0000U00000000P00000000
+#07512:00000000000000000000000000000000000000000000000000000P000000000000U10000000000000P00000000000000
+#07513:0000000O00000000000O000000000P000000U200000P0000
+#07514:0000000000000000000000000000000P0000000000000P00
+#07515:00000000000000000000000000000000000000000000000000000000000000000P000000000000U30000000000000P00
+#07518:00000000000000000000000000000000000P000000U40000
+#07519:TQTRTSTTTUTVTWTXTYTZ00000P0000U5
+
+#07611:0Q
+#07612:0000000R0T0V0X0000000000
+#07613:000000000000000S000U000W000Y00000000000000000000
+#07615:000000GQ
+#07616:NE14
+#07618:GNGP
+#07619:00GO0000
+
+#07711:00020000
+#07713:000000GU
+#07714:00GS0000
+#07716:0014
+#07718:00GT
+#07719:GR
+
+#07811:02
+#07812:GV0000GY
+#07813:00GX
+#07814:00GW0000
+#07816:0000000014000014
+
+#07911:00020202
+#07913:GZ
+#07915:00H00000
+#07918:000000H2
+#07919:00H1
+
+#08011:02
+#08013:00H5
+#08014:00H400H6
+#08016:00140000
+#08019:H3
+
+#08111:02000002
+#08113:00H80000
+#08114:00H9
+#08116:00140000
+#08118:H70000HA
+
+#08211:0000000000020000
+#08213:HB0000HE
+#08214:00HC0000
+#08216:00140000
+#08218:00HD
+
+#08311:02020200
+#08314:HF
+#08315:00HH
+#08316:00ND
+#08318:00HG0000
+#08319:000000HI
+
+#08411:00000002
+#08415:000000HM
+#08416:14
+#08418:HJHL
+#08419:00HK0000
+
+#08511:0002
+#08513:HN
+#08514:00HO00HQ
+#08516:14
+#08518:00HP
+
+#08611:0000000200000200
+#08612:HRHT
+#08613:00HS0000
+#08616:14
+#08619:000000HU
+
+#08711:02020200
+#08712:000000HY
+#08714:00HX
+#08715:HV
+#08716:00000014
+#08718:00HW0000
+
+#08811:0002
+#08812:00I1
+#08814:00I00000
+#08816:00000014
+#08818:HZ0000I2
+
+#08911:00020000
+#08912:00I40000
+#08914:I30000I6
+#08916:00000014
+#08918:00I5
+
+#09011:0002000002000200
+#09012:I70000IA
+#09014:00I9
+#09018:00I80000
+
+#09111:0302000000000000
+#09112:00ID
+#09113:00030000000000000000000000000000
+#09114:000000001D00001F
+#09115:IB1C00IE
+#09116:ND14
+#09118:0000001E
+#09119:00IC0000
+
+#09211:00020000
+#09212:00IG0000
+#09213:001I0000
+#09214:001H000000001K00
+#09215:IF001JII
+#09216:0014
+#09218:1GIH
+
+#09311:0200000000000002
+#09314:0000001N
+#09315:00001MIM
+#09316:0014
+#09318:IJ001L00IL00001O
+#09319:00IK0000
+
+#09411:00020202
+#09413:1PIO0000
+#09414:001T
+#09415:001R00IQ
+#09418:IN1Q0000IP000000
+#09419:0000001S00000000
+
+#09511:02
+#09513:00001D000000001H
+#09514:00000000IT1F0000
+#09515:1U0000IU
+#09516:00140000
+#09518:IRIS1E00
+#09519:0000001G
+
+#09611:02000002
+#09614:00IX
+#09615:1IIW1K00
+#09616:00140000
+#09618:001J00IY
+#09619:IV
+
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:00
+#09701:NH
+#09711:0000000000020000
+#09712:00J00000
+#09713:1L00001P
+#09714:IZ
+#09715:000000001N00001Q
+#09716:00140000
+#09718:00000000001OJ200
+#09719:001MJ100
+
+#09811:020000020000040004000400
+#09813:0000001S0000000000000000000004000000040000000400
+#09814:1R1T0000
+#09815:00J4001U
+#09816:00ND
+#09818:00J5
+#09819:J30000J6
+
+#09911:00000002
+#09912:00J800JA
+#09913:00000000001H0000
+#09914:1D00J91I
+#09915:0000001F00000000
+#09916:14
+#09918:J71G
+#09919:001E0000
+
+#10011:0002
+#10013:JB1K0000
+#10015:1J0000JE
+#10016:14
+#10018:00JC001L
+#10019:00JD
+
+#10111:0000000200000200
+#10112:0000JG00001Q001S
+#10113:0000001O00001R00
+#10114:1M1P
+#10115:001N00JI
+#10116:14
+#10118:00JH
+#10119:JF
+
+#10211:02020200
+#10213:0000001D
+#10214:1TJL
+#10216:00000014
+#10218:JJ1U
+#10219:00JK00JM
+
+#10311:0002
+#10312:0000001H00001J00
+#10313:001F00001I000000
+#10314:1E1G0000
+#10315:00JO0000
+#10316:00000014
+#10318:JN0000JQ
+#10319:00JP
+
+#10411:00020000
+#10412:000000JU
+#10413:001L
+#10414:00JS0000
+#10415:JR00001M
+#10416:00000014
+#10418:1K
+#10419:00JT
+
+#10511:0200000005050606
+#10513:000000001N000000JX00000000060006
+#10514:1N00001O00000000
+#10515:001O0000001S0000
+#10516:0000151600000000
+#10518:00001R1T
+#10519:JVJW00JY
+
+#10602:2
+#10608:01
+#10611:0200000000000000000000000000000000000000000000000000000000ZZ0000
+#10612:0000000000000000K1000000K200ZZZZ
+#10613:0000000000000000K0ZZZZZZ000000ZZ00ZZ0000000000ZZ00ZZ00ZZ000000ZZ
+#10614:00000000000000ZZ00000000ZZ00ZZ000000ZZ000000ZZ000000ZZ0000000000
+#10615:JZZZZZZZZZZZZZ000000000000ZZ0000000000ZZ00ZZ00000000000000000000
+#10616:NE
+#10618:0000000000ZZ0000
+
+#10702:2
+#10712:00000000000000ZZ00000000K6000000
+#10713:0000000000000000000000ZZ00ZZ00ZZ00000000000000ZZ00ZZ00ZZ00000000
+#10714:K300000000ZZZZ00K50000ZZ00ZZZZ00
+#10715:00ZZ000000ZZ000000ZZ00000000000000ZZ000000ZZ00000000000000ZZ00ZZ
+#10718:00ZZZZZZK400000000ZZZZ00000000ZZ
+#10719:000000ZZ000000ZZ0000000000000000000000ZZ000000000000000000000000
+
+#10802:2
+#10811:000000000000000000ZZ00000000000000000000000000000000000000000000
+#10812:00000000K8ZZZZ000000000000000000
+#10813:00000000000000ZZ000000ZZ00ZZ000000ZZ0000000000000000000000ZZ0000
+#10814:000000ZZ000000ZZK9ZZ00ZZ0000ZZZZ
+#10815:0000000000ZZ000000000000000000ZZ000000ZZ00ZZ00ZZ000000ZZ000000ZZ
+#10818:K7ZZZZ00000000000000ZZ00KAZZ0000
+#10819:00ZZ00ZZ000000000000000000000000000000000000000000ZZ000000000000
+
+#10902:2
+#10911:00000000000000000000000000000000000000ZZ000000000000000000000000
+#10912:000000ZZ0000000000ZZZZ0000000000
+#10913:0000000000ZZ00ZZ000000000000000000ZZ000000ZZ00000000000000000000
+#10914:KB00ZZ00KC0000ZZKD0000ZZ0000ZZ00
+#10915:00ZZ00ZZ0000000000ZZ000000ZZ00ZZ00000000000000ZZ000000ZZ00ZZ00ZZ
+#10918:00ZZ000000ZZZZ0000000000KEZZ00ZZ
+#10919:0000000000000000000000ZZ00000000000000000000000000ZZ000000000000
+
+#11002:2
+#11011:000000000000000000ZZ00000000000000000000000000000000000000000000
+#11012:00ZZ0000KGZZ00000000000000ZZ0000
+#11013:00ZZ00ZZ000000ZZ000000ZZ00ZZ0000000000000000000000ZZ00ZZ000000ZZ
+#11014:KF00ZZZZ0000ZZZZ00000000KI00ZZZZ
+#11015:0000000000ZZ000000000000000000ZZ000000ZZ000000ZZ0000000000ZZ0000
+#11018:0000000000000000KHZZZZZZ00000000
+#11019:0000000000000000000000000000000000ZZ000000ZZ00000000000000000000
+
+#11102:2
+#11111:00000000000000000000000000000000000000ZZ000000000000000000000000
+#11112:KJ000000000000ZZ00ZZZZ00KM000000
+#11113:00ZZ0000000000000000000000ZZ00ZZ00ZZ000000ZZ00ZZ00ZZ000000000000
+#11114:00ZZ00ZZ0000ZZ00KL0000ZZ00ZZ00ZZ
+#11115:000000ZZ00ZZ00ZZ000000ZZ000000000000000000000000000000ZZ00ZZ00ZZ
+#11118:0000ZZ00KKZZ0000000000000000ZZ00
+#11119:000000000000000000ZZ00000000000000000000000000000000000000000000
+
+#11202:2
+#11211:0000000000000000000000000000000000ZZ0000000000000000000000000000
+#11212:000000ZZ00000000KPZZ000000000000
+#11213:0000000000ZZ00ZZ0000000000ZZ00ZZ000000ZZ00ZZ00000000000000000000
+#11214:0000ZZ00KO00ZZZZ0000ZZZZ00000000
+#11215:000000ZZ0000000000ZZ00ZZ0000000000000000000000ZZ00000000000000ZZ
+#11218:KNZZ000000ZZ000000000000KQZZZZZZ
+#11219:00ZZ0000000000000000000000000000000000000000000000ZZ00ZZ00ZZ0000
+
+#11302:2
+#11311:000000000000000000ZZ000000000000000000ZZ000000000000000000000000
+#11312:00ZZZZ00KSZZ000000ZZZZ0000000000
+#11313:00ZZ00ZZ00ZZ00ZZ000000ZZ0000000000ZZ000000ZZ00000000000000000000
+#11314:KR0000ZZ0000ZZ00KT0000ZZ000000ZZ
+#11315:00000000000000000000000000ZZ00ZZ00000000000000ZZ000000ZZ00ZZ00ZZ
+#11318:00000000000000ZZ00000000KUZZZZ00
+#11319:00000000000000000000000000000000000000000000000000ZZ000000000000
+
+#11402:2
+#11411:000000000000000000000000000000000000000000000000000000ZZ00000000
+#11412:000000ZZ0000000000ZZ000000ZZZZ00
+#11413:0000000000ZZ00ZZ000000000000000000ZZ00ZZ0000000000ZZ000000ZZ0000
+#11414:0000ZZ00KW000000KX00ZZ00KY0000ZZ
+#11415:000000ZZ0000000000ZZ000000ZZ00ZZ0000000000ZZ00ZZ00000000000000ZZ
+#11418:KVZZ000000ZZZZZZ000000ZZ00000000
+#11419:00ZZ000000000000000000ZZ0000000000000000000000000000000000000000
+
+#11502:2
+#11511:00000000000000000000000000000000000000000000000000ZZ000000000000
+#11512:000000000000000000ZZ0000L2ZZ0000
+#11513:0000000000000000000000000000000000ZZ00ZZ000000ZZ000000ZZ00ZZ0000
+#11514:0000000000ZZZZ00L100ZZZZ0000ZZZZ
+#11515:00ZZ00000000000000ZZ00ZZ00ZZ00ZZ0000000000ZZ000000000000000000ZZ
+#11518:KZZZZZZZL00000ZZ0000000000000000
+#11519:000000ZZ00ZZ00ZZ000000000000000000000000000000000000000000000000
+
+#11602:2
+#11611:0000000000000000000000000000000000ZZ0000000000000000000000000000
+#11612:000000ZZ00000000L5ZZ00ZZ00000000
+#11613:0000000000ZZ00ZZ00000000000000ZZ000000ZZ00ZZ00ZZ0000000000000000
+#11614:0000ZZ00L40000ZZ0000ZZ00L6000000
+#11615:000000ZZ0000000000ZZ000000ZZ0000000000000000000000ZZ00ZZ000000ZZ
+#11618:L3ZZ000000ZZZZ000000000000ZZZZZZ
+#11619:00ZZ000000000000000000ZZ0000000000000000000000000000000000ZZ0000
+
+#11702:2
+#11711:00000000000000000000000000000000000000000000000000ZZ000000000000
+#11712:00000000000000ZZ00000000LAZZ0000
+#11713:00ZZ0000000000000000000000ZZ00ZZ0000000000ZZ00ZZ000000ZZ00000000
+#11714:L7ZZ00ZZ0000ZZ00L900ZZZZ0000ZZZZ
+#11715:000000ZZ00ZZ00ZZ000000ZZ0000000000ZZ00ZZ000000000000000000ZZ00ZZ
+#11718:0000ZZ00L8ZZ000000ZZ000000000000
+#11719:000000000000000000ZZ00000000000000000000000000000000000000000000
+
+#11802:2
+#11811:0000000000000000000000000000000000ZZZZZZ000000000000000000000000
+#11812:0000000000ZZ0000LD00ZZ0000000000
+#11813:000000000000000000ZZ00ZZ000000ZZ0000000000ZZ00000000000000000000
+#11814:00000000LC00ZZZZ000000ZZ00000000
+#11815:000000ZZ000000ZZ0000000000ZZ000000000000000000ZZ00000000000000ZZ
+#11818:LB00ZZ00ZZ00ZZ0000000000000000000000000000000000LE000000ZZZZZZ00
+#11819:00ZZ000000ZZ00000000000000000000000000000000000000ZZZZZZ00000000
+
+#11902:2
+#11911:000000000000000000000000000000000000000000000000000000ZZZZZZZZZZ
+#11912:0000000000000000LGZZZZZZ0000000000000000000000000000ZZ0000000000
+#11913:00000000ZZZZZZZZ00000000ZZZZ0000000000000000000000ZZ000000000000
+#11914:LFZZZZZZ00000000000000000000ZZ000000000000000000LI00000000000000
+#11915:000000000000000000000000000000ZZ00000000000000ZZ0000000000000000
+#11918:0000000000000000LH0000ZZ00000000
+#11919:0000000000000000000000000000000000ZZZZZZZZZZ00000000000000000000
+
+#12002:2
+#12012:LJZZZZZZ0000000000000000000000000000000000000000LMZZZZZZZZZZ0000
+#12013:00000000ZZZZ00000000000000000000000000000000ZZZZ000000000000ZZZZ
+#12014:000000000000ZZ000000000000000000LLZZZZZZZZZZ00000000000000000000
+#12015:00000000000000ZZ000000000000ZZZZ00000000000000000000000000000000
+#12018:0000000000000000LKZZZZZZZZZZ000000000000000000000000000000000000
+
+#12102:2
+#12114:LNZZ0000000000000000000000ZZ0000000000ZZZZZZ00000000000000000000
+#12115:0000ZZ000000ZZZZ000000ZZZZ00ZZ000000ZZ000000ZZZZ0000000000000000
+#12116:NE
+#12118:000000ZZ00ZZ0000LO00ZZ00000000ZZ00ZZ000000000000LQZZZZZZ0000ZZZZ
+#12119:00000000ZZ00000000ZZ000000000000LP0000000000000000000000ZZZZ0000
+
+#12202:2
+#12214:000000000000000000000000000000000000000000000000LUZZZZZZZZZZZZZZ
+#12215:00000000000000000000000000000000LTZZZZZZZZZZZZZZ0000000000000000
+#12218:0000000000000000LSZZZZZZZZZZZZZZ00000000000000000000000000000000
+#12219:LRZZZZZZZZZZZZZZ000000000000000000000000000000000000000000000000
+
+#12302:2
+#12311:0000000000000000LX00000000ZZ0000
+#12312:000000000000000000000000000000ZZ00ZZ00000000000000ZZ00ZZ00000000
+#12313:LVZZZZZZZZZZZZZZ000000000000ZZ000000ZZ0000000000LY000000ZZ00ZZZZ
+#12314:0000000000000000LWZZ0000ZZZZ0000000000ZZ0000ZZZZ0000000000ZZ0000
+#12315:00000000000000000000ZZZZ0000000000000000ZZZZ00000000000000000000
+
+#12402:2
+#12411:0000000000000000000000000000000000000000ZZZZZZ000000000000000000
+#12412:LZ000000000000000000000000000000000000ZZ000000ZZ0000000000000000
+#12413:00ZZZZZZZZZZZZZZ00000000000000000000ZZ0000000000M200000000000000
+#12414:0000000000000000M00000000000000000ZZ00000000000000ZZ000000000000
+#12415:000000000000000000ZZZZZZZZZZ0000M1000000000000000000ZZ00000000ZZ
+#12418:0000000000000000000000000000ZZZZ0000000000000000000000ZZZZ00ZZ00
+#12419:0000000000000000000000000000000000000000000000000000000000ZZ0000
+
+#12502:2
+#12511:0000000000000000000000000000000000ZZ0000000000000000000000000000
+#12512:0000000000000000M5ZZ000000000000
+#12513:00ZZ0000000000000000000000ZZ00ZZ000000ZZ000000000000000000000000
+#12514:M3ZZZZZZ0000ZZZZ0000ZZ00M60000ZZ
+#12515:000000ZZ00ZZ00ZZ000000ZZ000000000000000000ZZ00ZZ00ZZ000000ZZ00ZZ
+#12518:00000000M4ZZ0000000000ZZ00ZZZZ00
+#12519:000000000000000000ZZ0000000000000000000000000000000000ZZ00000000
+
+#12602:2
+#12611:000000000000000000ZZ00000000000000000000000000000000000000000000
+#12612:00000000M8ZZ00000000000000000000
+#12613:0000000000ZZ00ZZ000000ZZ0000000000ZZ000000000000000000ZZ000000ZZ
+#12614:0000ZZZZ0000ZZ00M9ZZ000000ZZZZZZ
+#12615:000000ZZ000000000000000000ZZ00ZZ000000ZZ0000000000ZZ000000ZZ0000
+#12618:M7ZZ0000000000ZZ0000ZZZZMA000000
+#12619:00ZZ00000000000000000000000000000000000000ZZ00ZZ0000000000000000
+
+#12702:2
+#12711:00ZZ000000000000000000000000000000000000000000000000000000000000
+#12712:MBZZ000000ZZ000000000000ME000000
+#12713:000000ZZ0000000000ZZ00ZZ00000000000000ZZ000000ZZ00ZZ000000000000
+#12714:0000ZZ00MC00ZZ0000ZZZZZZ00ZZ0000
+#12715:0000000000ZZ00ZZ0000000000ZZ000000ZZ000000ZZ0000000000ZZ00ZZ00ZZ
+#12718:000000ZZ000000ZZMD0000000000ZZZZ
+#12719:000000000000000000000000000000ZZ00000000000000000000000000000000
+
+#12802:2
+#12811:000000000000000000000000000000000000000000ZZ00000000000000000000
+#12812:00ZZ0000000000000000ZZZZ00000000
+#12813:00ZZ00ZZ000000000000000000ZZ0000000000ZZ000000ZZ0000000000000000
+#12814:MF00ZZ000000ZZZZ00ZZ0000MI000000
+#12815:0000000000ZZ00ZZ000000ZZ000000ZZ00ZZ00000000000000ZZ000000000000
+#12818:000000ZZMGZZ0000MH000000000000ZZ
+#12819:000000000000000000ZZ0000000000000000000000000000000000ZZ00000000
+#128D1:00000000000000ZZ
+#128D2:00000000000000ZZ
+#128D3:00000000000000ZZ
+#128D4:00000000000000ZZ
+#128D5:00000000000000ZZ
+#128D8:00000000000000ZZ
+#128D9:00000000000000ZZ
+
+#12902:2
+#12912:00ZZ000000000000
+#12913:MJ
+#12914:00MK0000
+#12918:000000MM
+#12919:00ML
+#129D1:0000ZZ00000000ZZ000000ZZ0000ZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#129D2:0000ZZ00000000ZZ000000ZZ0000ZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#129D3:0000ZZ00000000ZZ000000ZZ0000ZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#129D4:0000ZZ00000000ZZ000000ZZ0000ZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#129D5:0000ZZ00000000ZZ000000ZZ0000ZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#129D8:0000ZZ00000000ZZ000000ZZ0000ZZ00ZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZ
+#129D9:0000ZZ00000000ZZ000000ZZ0000ZZ0000ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+
+#13002:2
+#13012:00MP
+#13013:000000MQ
+#13014:MN
+#13015:00MO0000
+#130D1:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#130D2:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#130D3:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZ
+#130D4:00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#130D5:ZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#130D8:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#130D9:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+
+#13102:2
+#13111:MR
+#13113:00MS0000
+#13114:00MT
+#13119:000000MU
+#131D1:00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#131D2:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#131D3:ZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#131D4:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#131D5:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#131D8:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#131D9:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZ
+
+#13202:2
+#13213:MV
+#13215:00MW0000
+#13218:000000MY
+#13219:00MX
+#132D1:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#132D2:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#132D3:00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#132D4:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#132D5:ZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#132D8:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZ
+#132D9:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+
+#13302:2
+#13313:MZ0000N2
+#13315:00N00000
+#13319:00N1
+#133D1:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#133D2:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#133D3:00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZ
+#133D4:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#133D5:ZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#133D8:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#133D9:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+
+#13402:2
+#13413:00N5
+#13415:N30000N6
+#13419:00N40000
+#134D1:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#134D2:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#134D3:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#134D4:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#134D5:00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZ
+#134D8:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+#134D9:ZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+
+#13502:2
+#13513:00N80000
+#13515:00N9
+#13519:N70000NA
+#135D1:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZ0000ZZ
+#135D2:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZ0000ZZ
+#135D3:ZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZ0000ZZ
+#135D4:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZ0000ZZ
+#135D5:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZZZZZZZZZZZZZZZZZ00ZZ0000ZZ
+#135D8:ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZ0000ZZ
+#135D9:00ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ00ZZZZ00ZZ0000ZZ
+
+#13602:0.5
+#13618:NB
+#136D1:000000ZZ00000000
+#136D2:000000ZZ00000000
+#136D3:000000ZZ00000000
+#136D4:000000ZZ00000000
+#136D5:000000ZZ00000000
+#136D8:000000ZZ00000000
+#136D9:000000ZZ00000000
+
+#13708:02
+#13711:0Q
+#13714:0000000R0T0V0X0000000000
+#13716:NF
+#13718:000000000000000S000U000W000Y00000000000000000000
+#137D2:ZZ
+#137D3:ZZ
+#137D4:ZZ
+#137D5:ZZ
+#137D8:ZZ
+#137D9:ZZ
+
+
